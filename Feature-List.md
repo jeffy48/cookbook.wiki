@@ -2,7 +2,7 @@
 
 "Cookbook" is a recipe app. Add your own recipes to the Cookbook, create your own collection of recipes, and discover new recipes shared by other users.
 
-## 1. New account creation, log in, log out, and guest/demo login
+## 1. User
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
