@@ -1,14 +1,14 @@
 # Feature List
 
-"Placeholder Name" is a recipe app.
+"Cookbook" is a recipe app. Add your own recipes to the Cookbook, create your own collection of recipes, and discover new recipes shared by other users.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like fauxtweeting and fauxliking posts).
-* Logged in users are directed to their profile page which displays their fauxtweets.
-* Logged out users are directed to a page displaying several recent fauxtweets.
+* Users only have access to specific features when logged out (view recipes and reviews)
+* Logged in users are directed to ...
+* Logged out users are directed to ...
 
 ## 2. Recipe
 
@@ -23,3 +23,17 @@
 * Logged in users can edit a collection they own.
 * Logged in users can view their collections and other users' collections
 * Logged in users can delete a collection they own.
+
+## 4. Shopping List
+
+* A shopping list is created for every user upon sign up
+* Logged in users can view their shopping list
+* Logged in users can edit their shopping list
+
+## 5. Review
+
+* Logged in users can create a review for any public recipe they do not own
+* Logged in users can edit any of their created reviews
+* Logged in users can view reviews for any public recipes
+* Logged in users can delete a review they created.
+
