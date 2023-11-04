@@ -42,6 +42,22 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `DELETE /api/songs/:song-id`
 
+## Recipe Ingredients
+
+### Get all albums
+
+* Get all albums
+
+  * `GET /api/albums`
+
+## Recipe Instructions
+
+### Get all albums
+
+* Get all albums
+
+  * `GET /api/albums`
+
 ## Collections
 
 ### Get all albums
@@ -88,7 +104,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `DELETE /api/songs/:song-id/like`
 
-## Shopping List
+## Grocery List
 
 ### Get all playlists
 
