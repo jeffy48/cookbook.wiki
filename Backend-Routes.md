@@ -6,41 +6,59 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ### User Sign-Up
 
-* A new user can signup to create an account
+* Signs up a new user account and logs them in
 
-  * `POST /api/users`
+  * `POST /api/auth/signup`
 
 ### User Login
 
 * A signed up user can login to their account
 
-  * `POST /api/session`
+  * `POST /api/auth/login`
+
+### User Logout
+
+* A signed up user can log out of their account
+
+  * `POST /api/auth/logout`
 
 ## Recipes
 
-### Get all songs
+### Get all recipes
 
-* Get all songs
+* Get all recipes
 
-  * `GET /api/songs`
+  * `GET /api/recipes`
 
-### Create a new song
+### Get all user recipes
 
-* A logged in user can upload a new song
+* Get all recipes owned by the logged in user
 
-  * `POST /api/songs`
+  * `GET /api/recipes/:user_id`
 
-### Update an existing song
+### Get one recipe
 
-* A logged in user can update their existing song
+* Get a recipe by recipe_id
 
-  * `PUT /api/songs/:song-id`
+  * `GET /api/recipes/:recipe_id`
 
-### Delete an existing song
+### Create a new recipe
 
-* A logged in user can delete their existing song
+* A logged in user can create a new recipe
 
-  * `DELETE /api/songs/:song-id`
+  * `POST /api/recipes/create`
+
+### Update an existing recipe
+
+* A logged in user can update their existing recipe by recipe_id
+
+  * `PUT /api/recipes/:recipe_id`
+
+### Delete an existing recipe
+
+* A logged in user can delete their existing recipe by recipe_id
+
+  * `DELETE /api/recipes/:recipe_id`
 
 ## Recipe Ingredients
 
