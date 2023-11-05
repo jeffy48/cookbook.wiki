@@ -46,7 +46,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can create a new recipe
 
-  * `POST /api/recipes/create`
+  * `POST /api/recipes`
 
 ### Update an existing recipe
 
@@ -62,82 +62,150 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Recipe Ingredients
 
-### Get all albums
+### Get ingredients for a recipe
 
-* Get all albums
+* Get recipe ingredients by recipe_id
 
-  * `GET /api/albums`
+  * `GET /api/recipe-ingredients/:recipe_id`
+
+### Create a new ingredient for a recipe
+
+* A logged in user can create a new recipe ingredient for a recipe they own
+
+  * `POST /api/recipe-ingredients/:recipe_id`
+
+### Update an existing ingredient for a recipe
+
+* A logged in user can edit a recipe ingredient for a recipe they own
+
+  * `PUT /api/recipe-ingredients/:recipe_id`
+
+### Delete an existing ingredient for a recipe
+
+* A logged in user can delete a recipe ingredient for a recipe they own
+
+  * `DELETE /api/recipe-ingredients/:recipe_id`
 
 ## Recipe Instructions
 
-### Get all albums
+### Get instructions for a recipe
 
-* Get all albums
+* Get recipe instructions by recipe_id
 
-  * `GET /api/albums`
+  * `GET /api/recipe-instructions/:recipe_id`
+
+### Create a new instruction for a recipe
+
+* A logged in user can create a new recipe instruction for a recipe they own
+
+  * `POST /api/recipe-instructions/:recipe_id`
+
+### Update an existing instruction for a recipe
+
+* A logged in user can edit a recipe instruction for a recipe they own
+
+  * `PUT /api/recipe-instructions/:recipe_id`
+
+### Delete an existing instruction for a recipe
+
+* A logged in user can delete a recipe instruction for a recipe they own
+
+  * `DELETE /api/recipe-instructions/:recipe_id`
 
 ## Collections
 
-### Get all albums
+### Get all user collections
 
-* Get all albums
+* Get all collections owned by the logged in user
 
-  * `GET /api/albums`
+  * `GET /api/collections/user/:user_id`
 
-### Create an album
+### Create a new collection
 
-* A logged in user can create an album
+* A logged in user can create a new collection
 
-  * `POST /api/albums`
+  * `POST /api/collections`
 
-### Update an existing album
+### Update an existing collection for a user
 
-* A logged in user can update their existing album
+* A logged in user can edit an existing collection they own
 
-  * `PUT /api/albums/:album-id`
+  * `PUT /api/collections/:collection_id`
 
-### Delete an existing album
+### Delete an existing collection
 
-* A logged in user can delete their existing album
+* A logged in user can delete an existing collection they own
 
-  * `DELETE /api/albums/:album-id`
+  * `DELETE /api/collections/:collection_id`
+
+## Collection Recipes
+
+### Get all recipes in a collection
+
+* Get all recipes by collection id
+
+  * `GET /api/collection-recipes/:collection_id`
+
+### Add a recipe to a collection
+
+* A logged in user can add a recipe to a collection they own by recipe_id
+
+  * `POST /api/collection-recipes/:collection_id/:recipe_id`
+
+### Remove a recipe from a collection
+
+* A logged in user can remove a recipe from a collection they own by recipe_id
+
+  * `DELETE /api/collection-recipes/:collection_id/:recipe_id`
 
 ## Reviews
 
-### Get all liked songs by current user
+### Get all reviews for a recipe
 
-* Get all songs liked by the logged in user
+* Get all reviews for a recipe
 
-  * `GET /api/liked-songs`
+  * `GET /api/reviews/recipe/:recipe_id`
 
-### Like a song
+### Get all user reviews
 
-* A logged in user can like a song
+* A logged in user can get all reviews they've created
 
-  * `POST /api/songs/:song-id/like`
+  * `GET /api/reviews/user/:user_id`
 
-### Unlike a song
+### Create a new review for a recipe
 
-* A logged in user can unlike a song
+* A logged in user can create a new review for a recipe
 
-  * `DELETE /api/songs/:song-id/like`
+  * `POST /api/reviews`
+
+### Update a review for a recipe
+
+* A logged in user can edit a review they own for a recipe
+
+  * `PUT /api/reviews/:review_id`
+
+### Delete a review for a recipe
+
+* A logged in user can delete a review they own for a recipe
+
+  * `DELETE /api/reviews/:review_id`
 
 ## Grocery List
 
-### Get all playlists
+### Get all ingredients in the user's grocery list
 
-* A logged in user can get all their playlists
+* A logged in user can get all the recipe ingredients in their grocery list
 
-  * `GET /api/playlists`
+  * `GET /api/grocery/user/:user_id`
 
-### Create a playlist
+### Add an ingredient to a user's grocery list
 
-* A logged in user can create their own playlist
+* A logged in user can add a recipe's ingredients to their grocery list
 
-  * `POST /api/playlists`
+  * `POST /api/grocery/user/:user_id/:recipe_ingredient_id`
 
-### Delete a playlist
+### Delete an ingredient from a user's grocery list
 
-* A logged in user can delete their playlist
+* A logged in user can remove a recipe's ingredient from their grocery list
 
-  * `DELETE /api/playlists/:playlist-id`
+  * `DELETE /api/grocery/user/:user_id/:recipe_ingredient_id`
