@@ -34,7 +34,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * Get all recipes owned by the logged in user
 
-  * `GET /api/recipes/:user_id`
+  * `GET /api/users/:user_id/recipes`
 
 ### Get one recipe
 
@@ -66,25 +66,25 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * Get recipe ingredients by recipe_id
 
-  * `GET /api/recipe-ingredients/:recipe_id`
+  * `GET /api/recipes/:recipe_id/ingredients`
 
 ### Create a new ingredient for a recipe
 
 * A logged in user can create a new recipe ingredient for a recipe they own
 
-  * `POST /api/recipe-ingredients/:recipe_id`
+  * `POST /api/recipes/:recipe_id/ingredients`
 
 ### Update an existing ingredient for a recipe
 
 * A logged in user can edit a recipe ingredient for a recipe they own
 
-  * `PUT /api/recipe-ingredients/:recipe_id`
+  * `PUT /api/recipes/:recipe_id/ingredients/:ingredient_id`
 
 ### Delete an existing ingredient for a recipe
 
 * A logged in user can delete a recipe ingredient for a recipe they own
 
-  * `DELETE /api/recipe-ingredients/:recipe_id`
+  * `DELETE /api/recipes/:recipe_id/ingredients/:ingredient_id`
 
 ## Recipe Instructions
 
@@ -92,25 +92,25 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * Get recipe instructions by recipe_id
 
-  * `GET /api/recipe-instructions/:recipe_id`
+  * `GET /api/recipes/:recipe_id/instructions`
 
 ### Create a new instruction for a recipe
 
 * A logged in user can create a new recipe instruction for a recipe they own
 
-  * `POST /api/recipe-instructions/:recipe_id`
+  * `POST /api/recipes/:recipe_id/instructions`
 
 ### Update an existing instruction for a recipe
 
 * A logged in user can edit a recipe instruction for a recipe they own
 
-  * `PUT /api/recipe-instructions/:recipe_id`
+  * `PUT /api/recipes/:recipe_id/instructions/:instruction_id`
 
 ### Delete an existing instruction for a recipe
 
 * A logged in user can delete a recipe instruction for a recipe they own
 
-  * `DELETE /api/recipe-instructions/:recipe_id`
+  * `DELETE /api/recipes/:recipe_id/instructions/:instruction_id`
 
 ## Collections
 
@@ -118,7 +118,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * Get all collections owned by the logged in user
 
-  * `GET /api/collections/user/:user_id`
+  * `GET /api/users/:user_id/collections`
 
 ### Create a new collection
 
@@ -144,19 +144,19 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * Get all recipes by collection id
 
-  * `GET /api/collection-recipes/:collection_id`
+  * `GET /api/collections/:collection_id/recipes`
 
 ### Add a recipe to a collection
 
 * A logged in user can add a recipe to a collection they own by recipe_id
 
-  * `POST /api/collection-recipes/:collection_id/:recipe_id`
+  * `POST /api/collections/:collection_id/recipes`
 
 ### Remove a recipe from a collection
 
 * A logged in user can remove a recipe from a collection they own by recipe_id
 
-  * `DELETE /api/collection-recipes/:collection_id/:recipe_id`
+  * `DELETE /api/collections/:collection_id/recipes`
 
 ## Reviews
 
@@ -164,13 +164,13 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * Get all reviews for a recipe
 
-  * `GET /api/reviews/recipe/:recipe_id`
+  * `GET /api/reviews/recipes/:recipe_id`
 
 ### Get all user reviews
 
 * A logged in user can get all reviews they've created
 
-  * `GET /api/reviews/user/:user_id`
+  * `GET /api/users/:user_id/reviews`
 
 ### Create a new review for a recipe
 
@@ -196,16 +196,16 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can get all the recipe ingredients in their grocery list
 
-  * `GET /api/grocery/user/:user_id`
+  * `GET /api/users/:user_id/grocery_list`
 
 ### Add an ingredient to a user's grocery list
 
 * A logged in user can add a recipe's ingredients to their grocery list
 
-  * `POST /api/grocery/user/:user_id/:recipe_ingredient_id`
+  * `POST /api/grocery_lists/:grocery_list_id/ingredients`
 
 ### Delete an ingredient from a user's grocery list
 
 * A logged in user can remove a recipe's ingredient from their grocery list
 
-  * `DELETE /api/grocery/user/:user_id/:recipe_ingredient_id`
+  * `DELETE /api/grocery_lists/:grocery_list_id/ingredients/:ingredient_id`
