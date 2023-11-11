@@ -204,8 +204,14 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `POST /api/grocery-list-ingredients`
 
+### Update an ingredient from a user's grocery list
+
+* A logged in user can update a recipe's ingredients from their grocery list
+
+  * `PUT /api/grocery-list-ingredients/:grocery_list_ingredient_id`
+
 ### Delete an ingredient from a user's grocery list
 
 * A logged in user can remove a recipe's ingredient from their grocery list
 
-  * `DELETE /api/grocery-list-ingredients/:grocery_list_ingredient_id
+  * `DELETE /api/grocery-list-ingredients/:grocery_list_ingredient_id`
