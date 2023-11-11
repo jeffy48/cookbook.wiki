@@ -72,19 +72,19 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can create a new recipe ingredient for a recipe they own
 
-  * `POST /api/recipes/:recipe_id/ingredients`
+  * `POST /api/ingredients`
 
 ### Update an existing ingredient for a recipe
 
 * A logged in user can edit a recipe ingredient for a recipe they own
 
-  * `PUT /api/recipes/:recipe_id/ingredients/:ingredient_id`
+  * `PUT /api/ingredients/:ingredient_id`
 
 ### Delete an existing ingredient for a recipe
 
 * A logged in user can delete a recipe ingredient for a recipe they own
 
-  * `DELETE /api/recipes/:recipe_id/ingredients/:ingredient_id`
+  * `DELETE /api/ingredients/:ingredient_id`
 
 ## Recipe Instructions
 
@@ -98,19 +98,19 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can create a new recipe instruction for a recipe they own
 
-  * `POST /api/recipes/:recipe_id/instructions`
+  * `POST /api/instructions`
 
 ### Update an existing instruction for a recipe
 
 * A logged in user can edit a recipe instruction for a recipe they own
 
-  * `PUT /api/recipes/:recipe_id/instructions/:instruction_id`
+  * `PUT /api/instructions/:instruction_id`
 
 ### Delete an existing instruction for a recipe
 
 * A logged in user can delete a recipe instruction for a recipe they own
 
-  * `DELETE /api/recipes/:recipe_id/instructions/:instruction_id`
+  * `DELETE /api/instructions/:instruction_id`
 
 ## Collections
 
@@ -150,13 +150,13 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can add a recipe to a collection they own by recipe_id
 
-  * `POST /api/collections/:collection_id/recipes`
+  * `POST /api/collection-recipes`
 
 ### Remove a recipe from a collection
 
 * A logged in user can remove a recipe from a collection they own by recipe_id
 
-  * `DELETE /api/collections/:collection_id/recipes`
+  * `DELETE /api/collection-recipes/:collection_recipe_id`
 
 ## Reviews
 
@@ -164,7 +164,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * Get all reviews for a recipe
 
-  * `GET /api/reviews/recipes/:recipe_id`
+  * `GET /api/recipes/:recipe_id/reviews`
 
 ### Get all user reviews
 
@@ -196,16 +196,16 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can get all the recipe ingredients in their grocery list
 
-  * `GET /api/users/:user_id/grocery_list`
+  * `GET /api/users/:user_id/grocery-list-ingredients`
 
 ### Add an ingredient to a user's grocery list
 
 * A logged in user can add a recipe's ingredients to their grocery list
 
-  * `POST /api/grocery_lists/:grocery_list_id/ingredients`
+  * `POST /api/grocery-list-ingredients`
 
 ### Delete an ingredient from a user's grocery list
 
 * A logged in user can remove a recipe's ingredient from their grocery list
 
-  * `DELETE /api/grocery_lists/:grocery_list_id/ingredients/:ingredient_id`
+  * `DELETE /api/grocery-list-ingredients/:grocery_list_ingredient_id
